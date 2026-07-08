@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A modern, responsive calculator built with HTML, CSS, and JavaScript. Supports all basic arithmetic operations with keyboard input.">
+  <meta name="keywords" content="calculator, HTML, CSS, JavaScript, arithmetic, keyboard support, web app">
+  <meta name="author" content="CodeAlpha">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta property="og:title" content="Calculator - CodeAlpha Project">
+  <meta property="og:description" content="A modern, responsive calculator with keyboard support and arithmetic operations.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://codealpha-calculator.vercel.app">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Calculator - CodeAlpha Project">
+  <meta name="twitter:description" content="A modern, responsive calculator with keyboard support and arithmetic operations.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <title>Calculator</title>
+</head>
+<body>
+  <div class="container">
+    <div class="calculator">
+      <div class="display">
+        <div class="display-expression" id="expression"></div>
+        <div class="display-result" id="result">0</div>
+      </div>
+      <div class="buttons">
+        <button class="btn btn-ac" data-action="clear">AC</button>
+        <button class="btn btn-operator" data-value="(">(</button>
+        <button class="btn btn-operator" data-value=")">)</button>
+        <button class="btn btn-operator" data-value="/">÷</button>
+        <button class="btn btn-number" data-value="7">7</button>
+        <button class="btn btn-number" data-value="8">8</button>
+        <button class="btn btn-number" data-value="9">9</button>
+        <button class="btn btn-operator" data-value="*">×</button>
+        <button class="btn btn-number" data-value="4">4</button>
+        <button class="btn btn-number" data-value="5">5</button>
+        <button class="btn btn-number" data-value="6">6</button>
+        <button class="btn btn-operator" data-value="-">−</button>
+        <button class="btn btn-number" data-value="1">1</button>
+        <button class="btn btn-number" data-value="2">2</button>
+        <button class="btn btn-number" data-value="3">3</button>
+        <button class="btn btn-operator" data-value="+">+</button>
+        <button class="btn btn-number" data-value="0">0</button>
+        <button class="btn btn-number" data-value=".">.</button>
+        <button class="btn btn-action" data-value="%">%</button>
+        <button class="btn btn-equals" data-action="calculate">=</button>
+      </div>
+    </div>
+    <p class="hint">⌨ Keyboard supported</p>
+  </div>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
